@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+</head>
+<body>
+    <h1 id="title">Startup South Community Survey</h1>
+    <p id="description">Help us build a stronger Southern startup ecosystem. Share your experience, challenges, and what you need to grow.</p>
+
+    <form id="survey-form">
+        <label for="name" id="name-label">Full Name</label>
+        <input id="name" name="name" type="text" placeholder="Enter Full Name" required>
+
+        <br/>  <br/>
+
+        <label for="email" id="email-label">Email</label> 
+        <input id="email" name="email" type="email" placeholder="Enter Your Email Address" required>
+
+        <br/>  <br/>
+
+        <label for="number" id="number-label">Team Size</label> 
+        <input id="number" name="number" type="number" placeholder="Enter Your Team Size" min="1" max="500">
+
+        <br/>  <br/>
+
+        <label for="dropdown">Startup Stage</label>
+        <select id="dropdown">
+          <option disabled selected>Select your current stage</option>
+          <option value="idea">Idea / Pre-seed</option>
+          <option value="seed">Seed Funded</option>
+          <option value="series-a">Series A</option>
+          <option value="growth-stage">Growth Stage</option>
+          <option value="scaling">Scaling / Exit</option>
+        </select>
+
+        <br/>  <br/>
+
+        <p>Which sector best describes your startup?</p>
+        <input type="radio" 
+               name="sector"    
+               value="fintech" 
+               id="fintech" />
+        <label for="fintech">Fintech</label> <br />
+
+        <input type="radio" 
+               name="sector" 
+               value="healthtech" 
+               id="healthtech" />
+        <label for="healthtech">Healthtech</label> <br />
+
+        <input type="radio" 
+               name="sector" 
+               value="edtech" 
+               id="edtech" />
+        <label for="edtech">Edtech</label> <br />
+
+        <input type="radio" 
+               name="sector" 
+               value="agritech" 
+               id="agritech" />
+        <label for="agritech">Agritech</label> <br />
+
+        <input type="radio" 
+               name="sector" 
+               value="ecommerce" 
+               id="ecommerce" />
+        <label for="ecommerce">E-commerce</label> <br />
+
+        <input type="radio" 
+               name="sector" 
+               value="other" 
+               id="other-sector" />
+        <label for="other-sector">Other</label>
+
+        <br/> <br/>
+
+        <p>What support would help you most? (select all that apply)</p>
+
+        <input type="checkbox" name="support" value="funding" id="funding" />
+        <label for="funding">Access to funding</label><br />
+
+        <input type="checkbox" name="support" value="mentorship" id="mentorship" />
+        <label for="mentorship">Mentorship</label><br />
+
+        <input type="checkbox" name="support" value="coworking" id="coworking" />
+        <label for="coworking">Co-working space</label><br />
+
+        <input type="checkbox" name="support" value="talent" id="talent" />
+        <label for="talent">Talent &amp; hiring</label><br />
+
+        <input type="checkbox" name="support" value="networking" id="networking" />
+        <label for="networking">Networking events</label><br />
+
+        <input type="checkbox" name="support" value="legal" id="legal" />
+        <label for="legal">Legal &amp; compliance</label>
+
+        <br /> <br />
+
+        <label for="comments">Additional Comments</label><br />
+        <textarea id="comments" name="comments" placeholder="Share any challenges, ideas, or feedback for the community"></textarea>
+
+        <br /> <br />
+
+        <button type="submit" id="submit">Submit Survey</button>
+
+    </form>
+</body>
+</html>
